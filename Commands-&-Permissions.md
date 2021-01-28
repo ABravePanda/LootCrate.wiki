@@ -70,12 +70,12 @@ Default Permission: `lootcrate.command.meta`
 `/meta name <Name>`
 > Changes the name of the item you are holding in hand to the specified name
 
-`/meta lore <Line1|Line2|Line3>
+`/meta lore <Line1|Line2|Line3>`
 > Changes the lore of the item you are holding in hand to the specified lore
 
 > Use "|" to separate each line
 
-`/meta enchantment <Enchantment Name> <Level>
+`/meta enchantment <Enchantment Name> <Level>`
 > Adds the specified enchantment to the item you are holding in hand
 
 ***
