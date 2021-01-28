@@ -40,7 +40,7 @@ Finally, we need to add a key to our LootCrate. Hold the key you want to attach 
 
 Now that we have our LootCrate all set up with a location and a key, lets add our rewards. 
 
-To add a reward to the LootCrate, we must hold the reward item in our hand and issue the command `/lootcrate add <CrateID> <Min> <Max> <Chance> <true/false>` - `Example: /lootcrate add 219 1 64 50 false`
+To add a reward to the LootCrate, we must hold the reward item in our hand and issue the command `/lootcrate add <CrateID> <Min> <Max> <Chance> <true/false>` - `Example: /lootcrate add 219 1 64 50 false` Like `/lootcrate create`, a Reference # will be sent back to us. **Save** this as it will be used later
 
 Lets break this down:
 * `<CrateID>` is the Reference # of the LootCrate we want to add our item to
@@ -53,3 +53,12 @@ Lets break this down:
 If we want to reward the player with an item, always set the `<true/false>` to `false`.
 
 For something like a money reward, we don't want the player to receive and item, we only want them to receive the money. This is a situation when we would set the `true/false` to `true`
+
+### Adding Commands to Our Rewards
+
+Lets go back to that money example. If we want the player to receive money when they receive the money reward, we need to attach a `command` to the reward. We do this by issuing the command `/lootcrate command <CrateID> <ItemID> <Command>` - `Example /lootcrate command 219 11220 pay {player} 50`
+> TIP: You can use {player} as a placeholder for the player's name
+
+We can add infinite commands to rewards. Remember that all commands will be "issued" by the Console. 
+
+Now when the player receives the money reward, they just get $50, but they won't know that because there is no message telling them this. Lets add another command to our item to tell the player they received some money! `/lootcrate command 219 11220 message {player} &eYou received &a$50!`
