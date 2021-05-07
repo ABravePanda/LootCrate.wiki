@@ -102,3 +102,6 @@ Default Permission: `None - Console Only`
 
 `lootcrate.interact.*`
 > Gives player access to open every crate
+
+`lootcrate.notification`
+> Anyone with this permission will receive a notification upon login of plugins version and if there is an available update
