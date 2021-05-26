@@ -60,6 +60,9 @@ Default Permission: `lootcrate.command.*`
 `/lootcrate version` - `lootcrate.command.lootcrate.version`
 > Lists the plugin version and if there are updates
 
+`/lootcrate gui [CrateID]` - `lootcrate.command.lootcrate.gui`
+> Opens the lootcrate gui
+
 
 ***
 
