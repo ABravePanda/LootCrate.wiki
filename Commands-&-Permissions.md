@@ -33,8 +33,9 @@ Default Permission: `lootcrate.command.*`
 
 > Use TRUE if you want your key to have a glowing effect or FALSE if you do not
 
-`/lootcrate give <Player> <CrateID> [Amount]` - `lootcrate.command.lootcrate.give`
+`/lootcrate give <Player|all> <CrateID> [Amount]` - `lootcrate.command.lootcrate.give`
 > Gives the specified player the specified LootCrate key
+> Replace <Player> will <all> and all players will receive the lootkey!
 
 > You may optionally specify the amount of keys to give the player
 
