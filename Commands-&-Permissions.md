@@ -37,10 +37,10 @@ Default Permission: `lootcrate.command.*`
 > Gives the specified player the specified LootCrate key
 > Replace <Player> will <all> and all players will receive the lootkey!
 
+> You may optionally specify the amount of keys to give the player
+
 `/lootcrate claim` - `lootcrate.command.lootcrate.claim`
 > Allows players to claim the keys they have
-
-> You may optionally specify the amount of keys to give the player
 
 `/lootcrate set <[CrateID] or [none]>` - `lootcrate.command.lootcrate.set`
 > Attaches the specified LootCrate to the block the player is looking at
