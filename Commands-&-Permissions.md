@@ -35,6 +35,7 @@ Default Permission: `lootcrate.command.*`
 
 `/lootcrate give <Player|all> <CrateID> [Amount]` - `lootcrate.command.lootcrate.give`
 > Gives the specified player the specified LootCrate key
+
 > Replace "Player" with "all" and all online players will receive the lootkey
 
 > You may optionally specify the amount of keys to give the player
