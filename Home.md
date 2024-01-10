@@ -8,5 +8,5 @@
 
 ## Dependencies
 
-* [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays)
+* [DecentHolograms](https://www.spigotmc.org/resources/decentholograms-1-8-1-20-4-papi-support-no-dependencies.96927/)
 
