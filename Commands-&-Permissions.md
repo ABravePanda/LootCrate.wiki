@@ -68,6 +68,9 @@ Default Permission: `lootcrate.command.*`
 `/lootcrate gui [CrateID]` - `lootcrate.command.lootcrate.gui`
 > Opens the lootcrate gui
 
+`/lootcrate option [CrateID]` - `lootcrate.command.lootcrate.gui`
+> Opens the option gui menu
+
 `/lootcrate preview [CrateID]` - `lootcrate.command.lootcrate.preview`
 > Previews the specified crate's rewards
 
