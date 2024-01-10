@@ -23,7 +23,7 @@ When this command is issued, you will receive a message via chat that will give 
 Now that we have our LootCrate created, we can actually set it down somewhere. Currently, our LootCrate exists, but players can't access it. To change that, make your player look directly at the block you want to turn into a LootCrate.
 > TIP: This does not have to be a chest, but most players do use a chest
 
-Issue the command `/lootcrate set <CrateID>` - `Example: /lootcrate set 219` to assign the LootCrate to this block. If you have [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays) enabled, you will see holograms appear. You can edit these later.
+Issue the command `/lootcrate set <CrateID>` - `Example: /lootcrate set 219` to assign the LootCrate to this block. If you have [DecentHolograms](https://www.spigotmc.org/resources/decentholograms-1-8-1-20-4-papi-support-no-dependencies.96927/) enabled, you will see holograms appear. You can edit these later.
 
  ![Assigned LootCrate](https://i.imgur.com/XgxAsu6.png)
 
