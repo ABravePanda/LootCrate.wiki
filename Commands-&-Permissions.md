@@ -117,5 +117,13 @@ Default Permission: `None - Console Only`
 `lootcrate.interact.*`
 > Gives player access to open every crate
 
+`lootcrate.cooldown.<CrateID>`
+> Gives player access to bypass crate cooldowns
+
+> Example "lootcrate.cooldown.154"
+
+`lootcrate.cooldown.*`
+> Gives player access to bypass all crate cooldowns
+
 `lootcrate.notification`
 > Anyone with this permission will receive a notification upon login of plugins version and if there is an available update
